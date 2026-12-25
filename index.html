@@ -1,40 +1,28 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Motherboard Repair Shop</title></head>
-<body style="margin:0;font-family:sans-serif;background:#f4fbfb">
-<div style="background:#008080;color:#fff;padding:18px;text-align:center">
-<h1 style="margin:0;font-size:24px">Motherboard Repair Shop</h1>
-<p style="margin:6px 0">&#2478;&#2494;&#2470;&#2494;&#2480;&#2476;&#2507;&#2480;&#2509;&#2465; &#2480;&#2495;&#2474;&#2503;&#2479;&#2492;&#2494;&#2480; &#2486;&#2474;</p>
-<p style="margin:0">&#2478;&#2507;&#2476;&#2494;&#2439;&#2482; &#2488;&#2494;&#2480;&#2509;&#2477;&#2495;&#2488; &#2451; &#2447;&#2453;&#2509;&#2488;&#2503;&#2488;&#2480;&#2495;&#2460; | 01883220630</p></div>
-<div id="shopAll" style="padding:16px"></div>
-<script>
-const WA="8801883220630";
-const PRODUCTS=[
-{name:"Wireless Earbuds TWS",price:850,oldPrice:1200,img:"",stock:true},
-{name:"USB Type-C Cable",price:250,oldPrice:400,img:"",stock:true},
-{name:"Power Bank 10000mAh",price:1450,oldPrice:1850,img:"",stock:true},
-{name:"Tempered Glass",price:150,oldPrice:250,img:"",stock:true},
-{name:"Fast Charger 20W",price:650,oldPrice:900,img:"",stock:true},
-{name:"Phone Back Cover",price:350,oldPrice:500,img:"",stock:true},
-];
-const SERVICES=[
-{name:"&#2478;&#2494;&#2470;&#2494;&#2480;&#2476;&#2507;&#2480;&#2509;&#2465; &#2478;&#2503;&#2480;&#2494;&#2478;&#2468;",price:"500"},
-{name:"&#2476;&#2509;&#2479;&#2494;&#2463;&#2494;&#2480;&#2495; &#2474;&#2480;&#2495;&#2476;&#2480;&#2509;&#2468;&#2472;",price:"400"},
-{name:"&#2465;&#2495;&#2488;&#2474;&#2509;&#2482;&#2503; &#2474;&#2480;&#2495;&#2476;&#2480;&#2509;&#2468;&#2472;",price:"800"},
-{name:"&#2458;&#2494;&#2480;&#2509;&#2460;&#2495;&#2434; &#2474;&#2507;&#2480;&#2509;&#2463; &#2478;&#2503;&#2480;&#2494;&#2478;&#2468;",price:"300"},
-{name:"&#2474;&#2494;&#2472;&#2495;&#2468;&#2503; &#2477;&#2503;&#2460;&#2494; &#2475;&#2507;&#2472;",price:"300"},
-{name:"&#2488;&#2475;&#2463;&#2451;&#2479;&#2492;&#2509;&#2479;&#2494;&#2480; / &#2475;&#2509;&#2482;&#2509;&#2479;&#2494;&#2486;",price:"300"},
-{name:"&#2488;&#2509;&#2474;&#2495;&#2453;&#2494;&#2480; / &#2478;&#2494;&#2439;&#2453; &#2478;&#2503;&#2480;&#2494;&#2478;&#2468;",price:"350"},
-];
-const TK="&#2463;&#2494;&#2453;&#2494;";
-document.getElementById("shopAll").innerHTML=
-`<h2 style="color:#008080;text-align:center">&#2438;&#2478;&#2494;&#2470;&#2503;&#2480; &#2474;&#2467;&#2509;&#2479;</h2>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">`+
-PRODUCTS.map(p=>`<div style="background:#fff;padding:12px;border-radius:12px;text-align:center">
-<img src="${p.img}" onerror="this.style.display='none'" style="width:100%;height:110px;object-fit:cover;border-radius:8px;background:#e0f2f2">
-<br><b>${p.name}</b><br><span style="color:#ff8c00;font-weight:bold;font-size:18px">${p.price} ${TK}</span> <s style="color:#999">${p.oldPrice}</s><br>
-<small style="color:${p.stock?"green":"red"}">${p.stock?"&#2488;&#2509;&#2463;&#2453;&#2503; &#2438;&#2459;&#2503;":"&#2488;&#2509;&#2463;&#2453; &#2486;&#2503;&#2487;"}</small>
-<a href="https://wa.me/${WA}?text=${p.name} kinte chai" style="display:block;background:#008080;color:#fff;padding:9px;border-radius:8px;text-decoration:none;margin-top:8px">&#2437;&#2480;&#2509;&#2465;&#2494;&#2480; &#2453;&#2480;&#2497;&#2472;</a></div>`).join("")+
-`</div><h2 style="color:#008080;text-align:center;margin-top:28px">&#2478;&#2507;&#2476;&#2494;&#2439;&#2482; &#2488;&#2494;&#2480;&#2509;&#2477;&#2495;&#2488;</h2>
-<div style="background:#fff;border-radius:12px;padding:6px 14px">`+
-SERVICES.map(s=>`<p>${s.name}<a href="https://wa.me/${WA}?text=Service nite chai" style="float:right;color:#ff8c00;font-weight:bold;text-decoration:none">${s.price} ${TK} &#2469;&#2503;&#2453;&#2503; &gt;</a></p><hr>`).join("")+
-`</div><a href="tel:01883220630" style="display:block;background:#ff8c00;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:16px">&#2447;&#2454;&#2472;&#2439; &#2453;&#2482; &#2453;&#2480;&#2497;&#2472;</a>`;
-</script></body></html>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motherboard Repair Shop</title>
+<style>
+body{font-family:sans-serif;margin:0;background:#f5f5f5}
+header{background:#0a7a42;color:#fff;text-align:center;padding:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.card{background:#fff;border-radius:12px;padding:10px;text-align:center}
+.card img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.price{color:#0a7a42;font-weight:bold;font-size:18px}
+button{background:#0a7a42;color:#fff;border:0;padding:10px 20px;border-radius:8px;width:100%}
+</style>
+</head>
+<body>
+<header><h2>Motherboard Repair Shop</h2><p>মোবাইল রিপেয়ার ও এক্সেসরিজ</p></header>
+<div class="grid">
+<div class="card"><img src="IMG-20261225-WA0149.webp"><h3>Wireless Earbuds</h3><p class="price">৳৮৫০</p><button>অর্ডার করুন</button></div>
+<div class="card"><img src="IMG-20261225-WA0150.webp"><h3>Type-C Cable</h3><p class="price">৳২৫০</p><button>অর্ডার করুন</button></div>
+<div class="card"><img src="IMG-20261225-WA0151.webp"><h3>Power Bank</h3><p class="price">৳১,২০০</p><button>অর্ডার করুন</button></div>
+<div class="card"><img src="IMG-20261225-WA0152.webp"><h3>Tempered Glass</h3><p class="price">৳১৫০</p><button>অর্ডার করুন</button></div>
+<div class="card"><img src="IMG-20261225-WA0153.webp"><h3>Fast Charger</h3><p class="price">৳৪৫০</p><button>অর্ডার করুন</button></div>
+<div class="card"><img src="IMG-20261225-WA0154.webp"><h3>Phone Back Cover</h3><p class="price">৳৩০০</p><button>অর্ডার করুন</button></div>
+</div>
+</body>
+</html>
